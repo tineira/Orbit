@@ -11,7 +11,7 @@ Agent rules: https://github.com/tineira/agentic-os (read `README.md` first). Thi
 | Product copy language | en (UI strings, `<html lang="en">`). Visor line copy is not locked: closed in Notion first, never published to GitHub before |
 | Working language (docs, code, commits) | `docs/` prose in Spanish (tuteo); code, comments, commits and PRs in English |
 | Adversarial review | on for multi-file or risky changes; off for small fixes — Tomas can override |
-| Backlog / status | Linear project "Orbit" (team Tineria) |
+| Backlog / status | Linear project "Orbit" (team Tineira) |
 | Specs | In the Linear issue (build plans, acceptance, decisions for the issue). Older specs on Notion Orbit → Specs move into their issue when it is defined for a wave |
 | Game definition and durable decisions | Notion page [Orbit](https://app.notion.com/p/3d9a554c3c4081739622ed800df2f0f5) (definition, gameplay, story) |
 | Deploy | Vercel, production on push to `main` (alias `https://orbit.tineira.com`); project `orbit`, team `tineira1` |
