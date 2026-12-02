@@ -11,6 +11,7 @@ Agent rules: https://github.com/tineira/agentic-os (read `README.md` first). Thi
 | Product copy language | en (UI strings, `<html lang="en">`). Visor line copy is not locked: closed in Notion first, never published to GitHub before |
 | Working language (docs, code, commits) | `docs/` prose in Spanish (tuteo); code, comments, commits and PRs in English |
 | Adversarial review | on for multi-file or risky changes; off for small fixes — Tomas can override |
+| Threat model | A public game with no sign-in and no user data (Tomas, 2026-12-02; severity per agentic-os `rules/review.md` § Threat model and severity). Nothing to protect beyond production staying up and dependencies free of known high vulnerabilities (`npm audit` in the gate). A finding is a P3 unless it breaks orbit.tineira.com or the build. If the opt-in auth with a database is ever turned on in production, revisit this row |
 | Backlog / status | Linear project "Orbit" (team Tineira) |
 | Specs | In the Linear issue (build plans, acceptance, decisions for the issue). Older specs on Notion Orbit → Specs move into their issue when it is defined for a wave |
 | Game definition and durable decisions | Notion page [Orbit](https://app.notion.com/p/3d9a554c3c4081739622ed800df2f0f5) (definition, gameplay, story) |
